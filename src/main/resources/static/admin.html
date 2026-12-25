@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Общественное голосование</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Общественное голосование</h1>
+        <a href="/">← Назад к списку</a>
+    </header>
+    <p id="message" role="alert"></p>
+    <section id="panel">
+        <form id="login" hidden>
+            <h2>Вход для администратора</h2>
+            <label>Логин
+                <input id="name" autocomplete="username" required maxlength="50">
+            </label>
+            <label>Пароль
+                <input id="password" type="password" autocomplete="current-password" required>
+            </label>
+            <button>Войти</button>
+        </form>
+        <form id="editor" hidden>
+            <h2>Управление опросами</h2>
+            <label>Создайте опрос или выберите существующий
+                <select id="select">
+                    <option value="">Создать опрос</option>
+                </select>
+            </label>
+            <label>Вопрос
+                <input id="question" required maxlength="150">
+            </label>
+            <div id="newOptions">
+                <label>Ответы, каждый с новой строки
+                    <textarea id="answers" rows="5" required></textarea>
+                </label>
+                <p>От 2 до 8 разных ответов, до 80 символов каждый.</p>
+            </div>
+            <p id="hint" hidden>Можно исправить вопрос. Варианты и голоса сохранятся.</p>
+            <button>Сохранить</button>
+            <button id="delete" type="button" hidden>Удалить опрос</button>
+            <button id="logout" type="button">Выйти</button>
+        </form>
+    </section>
+    <script src="api.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
+

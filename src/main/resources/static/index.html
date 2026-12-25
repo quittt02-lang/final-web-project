@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Общественное голосование</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Общественное голосование</h1>
+    <p id="message" role="alert"></p>
+    <main id="home">
+        <div id="list"></div>
+        <a class="primary" href="admin.html">Управление опросами</a>
+    </main>
+    <div id="poll" hidden>
+        <a href="/">← Назад к списку</a>
+        <section>
+            <h2 id="title"></h2>
+            <form id="vote">
+                <div id="choices"></div>
+                <button>Проголосовать</button>
+            </form>
+            <p id="status"></p>
+            <details id="results">
+                <summary>Результаты</summary>
+                <div id="bars"></div>
+                <button id="refresh">Обновить</button>
+            </details>
+        </section>
+    </div>
+    <script src="api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
